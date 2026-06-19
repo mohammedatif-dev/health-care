@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare Medical Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f9ff;
+}
+
+header{
+    background:#0077b6;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,119,182,0.8),
+    rgba(0,119,182,0.8)),
+    url('https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1200&q=80');
+    background-size:cover;
+    color:white;
+}
+
+.hero-content h2{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:white;
+    color:#0077b6;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.section{
+    padding:60px 50px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:30px;
+    color:#0077b6;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card button{
+    background:#0077b6;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact{
+    background:#0077b6;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#023e8a;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>HealthCare Medical Store</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#products">Medicines</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Your Trusted Medical Store</h2>
+        <p>Medicines, Healthcare Products & Fast Delivery</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <h2>Popular Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Medicine">
+            <h3>Paracetamol</h3>
+            <p>Effective relief from fever and pain.</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Medicine">
+            <h3>Vitamin Tablets</h3>
+            <p>Boost immunity and overall health.</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Medicine">
+            <h3>First Aid Kit</h3>
+            <p>Essential medical supplies for emergencies.</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <p>✔ Prescription Medicines</p>
+    <p>✔ Home Delivery</p>
+    <p>✔ Health Supplements</p>
+    <p>✔ 24/7 Customer Support</p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Main Road, Your City</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉ info@healthcaremedical.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 HealthCare Medical Store. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
